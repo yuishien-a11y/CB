@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27 17:36",
-  "count": 390,
+  "updated": "2026-11-30 20:27",
+  "count": 388,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -1754,14 +1754,6 @@
       "issue_date": "2024-03-06",
       "conv_ratio": 0.0
     },
-    "54642": {
-      "stock_code": "5464",
-      "company": "霖宏",
-      "conv_price": 33.4,
-      "maturity": "2029-05-25",
-      "issue_date": "2026-05-25",
-      "conv_ratio": 83.24
-    },
     "55344": {
       "stock_code": "5534",
       "company": "長虹",
@@ -1849,14 +1841,6 @@
       "maturity": "2027-06-21",
       "issue_date": "2024-06-21",
       "conv_ratio": 85.33
-    },
-    "61263": {
-      "stock_code": "6126",
-      "company": "信音",
-      "conv_price": 28.5,
-      "maturity": "2026-11-30",
-      "issue_date": "2023-11-30",
-      "conv_ratio": 85.68
     },
     "61343": {
       "stock_code": "6134",
