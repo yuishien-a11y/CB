@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 09:19",
+  "updated": "2026-12-04 16:18",
   "count": 388,
   "data": {
     "11011": {
@@ -72,7 +72,7 @@
       "conv_price": 140.3,
       "maturity": "2028-03-18",
       "issue_date": "2025-03-18",
-      "conv_ratio": 5.38
+      "conv_ratio": 6.92
     },
     "14381": {
       "stock_code": "1438",
@@ -160,7 +160,7 @@
       "conv_price": 33.6,
       "maturity": "2028-03-03",
       "issue_date": "2025-03-03",
-      "conv_ratio": 0.0
+      "conv_ratio": 1.15
     },
     "16095": {
       "stock_code": "1609",
@@ -344,7 +344,7 @@
       "conv_price": 75.0,
       "maturity": "2028-06-17",
       "issue_date": "2025-06-17",
-      "conv_ratio": 93.12
+      "conv_ratio": null
     },
     "23742": {
       "stock_code": "2374",
@@ -392,7 +392,7 @@
       "conv_price": 26.1,
       "maturity": "2027-11-29",
       "issue_date": "2024-11-29",
-      "conv_ratio": 42.63
+      "conv_ratio": 98.12
     },
     "24424": {
       "stock_code": "2442",
@@ -400,7 +400,7 @@
       "conv_price": 26.4,
       "maturity": "2027-12-25",
       "issue_date": "2024-12-25",
-      "conv_ratio": 22.07
+      "conv_ratio": 41.75
     },
     "24643": {
       "stock_code": "2464",
@@ -792,7 +792,7 @@
       "conv_price": 63.01,
       "maturity": "2031-08-07",
       "issue_date": "2026-08-07",
-      "conv_ratio": 0.0
+      "conv_ratio": 1.5
     },
     "31415": {
       "stock_code": "3141",
@@ -952,7 +952,7 @@
       "conv_price": 38.8,
       "maturity": "2027-11-27",
       "issue_date": "2024-11-27",
-      "conv_ratio": 0.0
+      "conv_ratio": 99.8
     },
     "33621": {
       "stock_code": "3362",
@@ -984,7 +984,7 @@
       "conv_price": 136.8,
       "maturity": "2027-01-25",
       "issue_date": "2024-01-25",
-      "conv_ratio": 28.82
+      "conv_ratio": 31.98
     },
     "34793": {
       "stock_code": "3479",
@@ -2072,7 +2072,7 @@
       "conv_price": 61.0,
       "maturity": "2027-10-15",
       "issue_date": "2024-10-15",
-      "conv_ratio": 84.5
+      "conv_ratio": 86.25
     },
     "64324": {
       "stock_code": "6432",
@@ -2384,7 +2384,7 @@
       "conv_price": 150.0,
       "maturity": "2027-08-15",
       "issue_date": "2024-08-15",
-      "conv_ratio": 89.62
+      "conv_ratio": 89.98
     },
     "68351": {
       "stock_code": "6835",
@@ -2648,7 +2648,7 @@
       "conv_price": 203.5,
       "maturity": "2031-01-20",
       "issue_date": "2026-01-20",
-      "conv_ratio": 69.8
+      "conv_ratio": 72.2
     },
     "80213": {
       "stock_code": "8021",
@@ -2776,7 +2776,7 @@
       "conv_price": 126.8,
       "maturity": "2030-01-10",
       "issue_date": "2025-01-10",
-      "conv_ratio": 88.27
+      "conv_ratio": 88.68
     },
     "81552": {
       "stock_code": "8155",
@@ -3040,7 +3040,7 @@
       "conv_price": 112.9,
       "maturity": "2027-11-15",
       "issue_date": "2024-11-15",
-      "conv_ratio": 0.6
+      "conv_ratio": 85.2
     },
     "99063": {
       "stock_code": "9906",
