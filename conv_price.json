@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 16:18",
+  "updated": "2026-12-07 20:57",
   "count": 388,
   "data": {
     "11011": {
@@ -992,7 +992,7 @@
       "conv_price": 121.5,
       "maturity": "2027-01-22",
       "issue_date": "2024-01-22",
-      "conv_ratio": 7.95
+      "conv_ratio": 8.06
     },
     "34834": {
       "stock_code": "3483",
@@ -1880,7 +1880,7 @@
       "conv_price": 46.4,
       "maturity": "2029-10-02",
       "issue_date": "2026-10-02",
-      "conv_ratio": 0.0
+      "conv_ratio": 1.2
     },
     "61777": {
       "stock_code": "6177",
@@ -2552,7 +2552,7 @@
       "conv_price": 190.0,
       "maturity": "2028-10-02",
       "issue_date": "2025-10-02",
-      "conv_ratio": 56.34
+      "conv_ratio": 61.63
     },
     "69821": {
       "stock_code": "6982",
@@ -2624,7 +2624,7 @@
       "conv_price": 73.9,
       "maturity": "2028-10-20",
       "issue_date": "2025-10-20",
-      "conv_ratio": 0.02
+      "conv_ratio": 0.14
     },
     "77381": {
       "stock_code": "7738",
