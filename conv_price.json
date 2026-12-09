@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 19:41",
+  "updated": "2026-12-09 22:42",
   "count": 388,
   "data": {
     "11011": {
@@ -345,6 +345,14 @@
       "maturity": "2028-06-17",
       "issue_date": "2025-06-17",
       "conv_ratio": null
+    },
+    "23673": {
+      "stock_code": "2367",
+      "company": "燿華",
+      "conv_price": 42.3,
+      "maturity": "2031-12-16",
+      "issue_date": "2026-12-16",
+      "conv_ratio": 0.0
     },
     "23742": {
       "stock_code": "2374",
@@ -2249,14 +2257,6 @@
       "maturity": "2028-09-20",
       "issue_date": "2023-09-20",
       "conv_ratio": 96.67
-    },
-    "66241": {
-      "stock_code": "6624",
-      "company": "萬年清",
-      "conv_price": 42.2,
-      "maturity": "2029-07-05",
-      "issue_date": "2024-07-05",
-      "conv_ratio": 93.2
     },
     "66292": {
       "stock_code": "6629",
