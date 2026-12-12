@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 00:32",
-  "count": 388,
+  "updated": "2026-12-12 00:44",
+  "count": 389,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -808,6 +808,14 @@
       "conv_price": 81.83,
       "maturity": "2029-09-22",
       "issue_date": "2026-09-22",
+      "conv_ratio": 0.0
+    },
+    "31471": {
+      "stock_code": "3147",
+      "company": "大綜",
+      "conv_price": 310.0,
+      "maturity": "2029-12-21",
+      "issue_date": "2026-12-21",
       "conv_ratio": 0.0
     },
     "31494": {
