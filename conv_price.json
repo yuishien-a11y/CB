@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 00:44",
-  "count": 389,
+  "updated": "2026-12-15 03:58",
+  "count": 388,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -2057,14 +2057,6 @@
       "maturity": "2028-06-13",
       "issue_date": "2023-06-13",
       "conv_ratio": 0.08
-    },
-    "62843": {
-      "stock_code": "6284",
-      "company": "佳邦",
-      "conv_price": 92.0,
-      "maturity": "2026-12-14",
-      "issue_date": "2023-12-14",
-      "conv_ratio": 0.0
     },
     "62854": {
       "stock_code": "6285",
