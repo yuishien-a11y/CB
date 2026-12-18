@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 14:33",
-  "count": 388,
+  "updated": "2026-12-18 14:16",
+  "count": 386,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -1057,14 +1057,6 @@
       "maturity": "2027-08-15",
       "issue_date": "2024-08-15",
       "conv_ratio": 0.0
-    },
-    "35221": {
-      "stock_code": "3522",
-      "company": "御頂",
-      "conv_price": 19.5,
-      "maturity": "2026-12-18",
-      "issue_date": "2023-12-18",
-      "conv_ratio": 17.93
     },
     "35265": {
       "stock_code": "3526",
@@ -2249,14 +2241,6 @@
       "maturity": "2029-05-04",
       "issue_date": "2026-05-04",
       "conv_ratio": 0.0
-    },
-    "66163": {
-      "stock_code": "6616",
-      "company": "特昇-KY",
-      "conv_price": 14.8,
-      "maturity": "2028-09-20",
-      "issue_date": "2023-09-20",
-      "conv_ratio": 96.67
     },
     "66292": {
       "stock_code": "6629",
