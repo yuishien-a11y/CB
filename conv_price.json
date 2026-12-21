@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 14:16",
-  "count": 386,
+  "updated": "2026-12-21 17:05",
+  "count": 382,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -209,14 +209,6 @@
       "maturity": "2028-08-01",
       "issue_date": "2025-08-01",
       "conv_ratio": 0.0
-    },
-    "19094": {
-      "stock_code": "1909",
-      "company": "榮成",
-      "conv_price": 26.2,
-      "maturity": "2026-12-20",
-      "issue_date": "2021-12-20",
-      "conv_ratio": 97.71
     },
     "20344": {
       "stock_code": "2034",
@@ -1970,22 +1962,6 @@
       "issue_date": "2026-01-21",
       "conv_ratio": 68.43
     },
-    "62075": {
-      "stock_code": "6207",
-      "company": "雷科",
-      "conv_price": 52.1,
-      "maturity": "2028-08-26",
-      "issue_date": "2025-08-26",
-      "conv_ratio": 95.58
-    },
-    "62076": {
-      "stock_code": "6207",
-      "company": "雷科",
-      "conv_price": 50.6,
-      "maturity": "2028-09-05",
-      "issue_date": "2025-09-05",
-      "conv_ratio": 84.0
-    },
     "62194": {
       "stock_code": "6219",
       "company": "富旺",
@@ -2953,14 +2929,6 @@
       "maturity": "2027-07-15",
       "issue_date": "2024-07-15",
       "conv_ratio": 0.07
-    },
-    "84881": {
-      "stock_code": "8488",
-      "company": "吉源-KY",
-      "conv_price": 18.5,
-      "maturity": "2026-12-19",
-      "issue_date": "2023-12-19",
-      "conv_ratio": 0.0
     },
     "84891": {
       "stock_code": "8489",
