@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 15:55",
-  "count": 383,
+  "updated": "2026-12-30 15:31",
+  "count": 381,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -217,14 +217,6 @@
       "maturity": "2029-10-02",
       "issue_date": "2024-10-02",
       "conv_ratio": 0.0
-    },
-    "21043": {
-      "stock_code": "2104",
-      "company": "國際中橡",
-      "conv_price": 21.2,
-      "maturity": "2028-10-13",
-      "issue_date": "2023-10-13",
-      "conv_ratio": 99.76
     },
     "22013": {
       "stock_code": "2201",
@@ -3017,14 +3009,6 @@
       "maturity": "2029-07-23",
       "issue_date": "2024-07-23",
       "conv_ratio": 31.65
-    },
-    "99353": {
-      "stock_code": "9935",
-      "company": "慶豐富",
-      "conv_price": 34.9,
-      "maturity": "2027-10-14",
-      "issue_date": "2024-10-14",
-      "conv_ratio": 98.7
     },
     "99392": {
       "stock_code": "9939",
