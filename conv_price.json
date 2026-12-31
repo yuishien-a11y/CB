@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 15:31",
-  "count": 381,
+  "updated": "2026-12-31 15:38",
+  "count": 380,
   "data": {
     "11011": {
       "stock_code": "1101",
@@ -1249,14 +1249,6 @@
       "maturity": "2029-03-24",
       "issue_date": "2026-03-24",
       "conv_ratio": 0.0
-    },
-    "37171": {
-      "stock_code": "3717",
-      "company": "聯嘉投控",
-      "conv_price": 17.5,
-      "maturity": "2029-01-21",
-      "issue_date": "2026-01-21",
-      "conv_ratio": 78.23
     },
     "41135": {
       "stock_code": "4113",
